@@ -1,0 +1,24 @@
+# shiphl. — static site, no build step
+[build]
+  publish = "."
+
+# Clean URLs
+[[redirects]]
+  from = "/crm"
+  to = "/crm.html"
+  status = 200
+
+[[redirects]]
+  from = "/book"
+  to = "/book.html"
+  status = 200
+
+[[redirects]]
+  from = "/network"
+  to = "/network.html"
+  status = 200
+
+[[redirects]]
+  from = "/dashboard"
+  to = "/dashboard.html"
+  status = 200
